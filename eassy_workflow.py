@@ -5,7 +5,7 @@ from pydantic import BaseModel,Field
 from langchain_groq import ChatGroq
 import os
 load_dotenv()
-print(os.getenv("GROQ_API_KEY"))
+
 
 model=ChatGroq(model='openai/gpt-oss-120b')
 

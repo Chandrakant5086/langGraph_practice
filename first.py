@@ -3,7 +3,6 @@ import os
 
 load_dotenv()
 
-print(os.getenv("GROQ_API_KEY"))  # should print key
 from langchain_groq import ChatGroq
 
 llm = ChatGroq(
